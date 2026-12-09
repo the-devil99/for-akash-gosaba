@@ -1,0 +1,5 @@
+# robots.txt for https://sundarbanriverview.com
+User-agent: *
+Allow: /
+
+Sitemap: https://sundarbanriverview.com/sitemap.xml

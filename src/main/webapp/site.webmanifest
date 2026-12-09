@@ -1,0 +1,12 @@
+{
+  "name": "Sundarban Explorer | Sundarban River View",
+  "short_name": "Sundarban",
+  "description": "Sundarban tour packages: tiger safaris, river cruises and village homestays.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071610",
+  "theme_color": "#0e2a20",
+  "icons": [
+    { "src": "images/tiger-cursor.png", "sizes": "181x200", "type": "image/png", "purpose": "any" }
+  ]
+}
